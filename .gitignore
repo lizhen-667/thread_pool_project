@@ -1,0 +1,13 @@
+# 编译产物（源码保留，ELF 可执行文件不入库）
+*.o
+*.out
+a.out
+fork_isolation
+thread_race
+thread_mutex
+cost_comapre
+
+# 编辑器临时文件
+.vscode/*
+!.vscode/tasks.json
+*.swp
