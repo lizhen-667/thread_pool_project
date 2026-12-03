@@ -1,5 +1,9 @@
-#include <thread_race.c>
-// ... 头文件同上
+#include <stdio.h>
+#include <pthread.h>
+
+long shared_counter = 0;
+#define ITERATIONS 10000000L
+
 pthread_mutex_t lock = PTHREAD_MUTEX_INITIALIZER;
 
 void* worker(void* arg) {
@@ -22,3 +26,4 @@ int main() {
     printf("Actual:   %ld\n", shared_counter);
     return 0;
 }
+
