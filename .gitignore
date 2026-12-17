@@ -6,6 +6,7 @@ fork_isolation
 thread_race
 thread_mutex
 cost_comapre
+ThreadPool_realize/TestThread
 
 # 编辑器临时文件
 .vscode/*
